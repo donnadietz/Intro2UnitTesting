@@ -32,16 +32,17 @@ def fibonacci(n):
     v[0]=1
     if n==1:
         return v
-    # Since this is Python, the indentation matters! 
+    # Since this is Python, the indentation matters! Be careful!
     # Step Six: Uncomment the following three lines by removing the # symbols.
-    # v[1]=1
-    # if n==2:
-    #     return v
+    #v[1]=1
+    #if n==2:
+    #    return v
     for i in range(2,n):
         v[i]=v[i-1]+v[i-2]
     return v
 
 
+# Step Seven: Create a new error on purpose somewhere in one function.
 # Step Eight: Circumvent your messed up code by using the Key again.
 
 # At the top of your code, re-insert:
